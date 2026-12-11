@@ -30,21 +30,22 @@ A simulation-based search algorithm that explores possible game outcomes through
 - Minimax with Alpha-Beta Pruning – Adversarial search algorithm.
 - Monte Carlo Tree Search (MCTS) – Simulation-based search algorithm.
 
+ 
 📁 Project Structure
 
-SmartConnectFourGame/ 
+SmartConnectFourGame/
 │
-├── alpha_beta.py 
-├── board.py 
-├── experiments.py 
-├── gameLogic.py 
-├── gui.py  
-├── main.py  
-├── match_runner.py  
-├── mcts.py  
-│
-├── .gitignore 
-└── README.md 
+├── alpha_beta.py
+├── board.py
+├── experiments.py
+├── gameLogic.py
+├── gui.py
+├── main.py
+├── match_runner.py
+├── mcts.py
+├── .gitignore
+└── README.md
+
 
 🚀 Getting Started
 
