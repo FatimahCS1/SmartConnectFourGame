@@ -34,17 +34,17 @@ A simulation-based search algorithm that explores possible game outcomes through
 📁 Project Structure
 
 SmartConnectFourGame/
-│
-├── alpha_beta.py
-├── board.py
-├── experiments.py
-├── gameLogic.py
-├── gui.py
-├── main.py
-├── match_runner.py
-├── mcts.py
-├── .gitignore
-└── README.md
+│ 
+├── alpha_beta.py 
+├── board.py 
+├── experiments.py 
+├── gameLogic.py 
+├── gui.py 
+├── main.py 
+├── match_runner.py 
+├── mcts.py 
+├── .gitignore 
+└── README.md 
 
 
 🚀 Getting Started
