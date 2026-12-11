@@ -93,3 +93,15 @@ Majd Idris
 ---
 
 A university project developed at Al-Imam Muhammad Ibn Saud Islamic University as part of exploring Artificial Intelligence and game search algorithms.
+
+
+Game Interfaces
+
+Game Modes
+![Game Modes](z-Modes.png)
+
+AI Selection
+![AI Selection](z-AI.png)
+
+Game Board
+![Game Board](z-Board.png)
