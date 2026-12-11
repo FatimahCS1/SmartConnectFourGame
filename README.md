@@ -80,8 +80,10 @@ Installation
 
 👩‍💻 Author
 
-Fatimah Abdullah Alhabshi (Team Leader)
-Sedra Amro Alyaseen
+Fatimah Abdullah Alhabshi (Team Leader)  
+
+Sedra Amro Alyaseen  
+
 Majd Idris 
 
 
